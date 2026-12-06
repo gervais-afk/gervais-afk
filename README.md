@@ -1,134 +1,179 @@
 <div align="center">
 
-# KOA MARIE GERVAIS NELLY
-### Lead AI Engineer & Data Architect | Founder & Architect @ Archi Cam AI
-**Applied AI & Data Systems Engineer • Google Developer Program Member • Specialist in Sovereign Multi-Agent Architectures, Neo4j GraphRAG, Production MLOps & Critical Infrastructure Systems (Civil Engineering & ICAO AVSEC)**
+# KOA Marie Gervais Nelly
 
-[![Portfolio](https://img.shields.io/badge/Portfolio_Web-portfolio--gervais.vercel.app-00F2FE?style=for-the-badge&logo=vercel&logoColor=black)](https://portfolio-gervais.vercel.app)
+**AI Engineer & Data Architect** · RAG & GraphRAG · Agentic pipelines · AI for construction
+
+*Civil engineer turned AI engineer: I build AI tools that domain experts can check, line by line.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--gervais.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-gervais.vercel.app/?lang=en)
+[![CV](https://img.shields.io/badge/CV-PDF_(EN)-0F766E?style=for-the-badge&logo=readthedocs&logoColor=white)](https://portfolio-gervais.vercel.app/KOA_MARIE_GERVAIS_NELLY_CV_EN.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marie--gervais--koa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marie-gervais-koa)
-[![Devpost](https://img.shields.io/badge/Devpost-magenel85-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/magenel85)
-[![Google Developer](https://img.shields.io/badge/Google_Developer-Profile-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://me.developers.google.com/u/113140160674270711299)
-[![Email](https://img.shields.io/badge/Email-magenel85@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:magenel85@gmail.com)
-[![YouTube](https://img.shields.io/badge/YouTube-Le_Lab_du_Machine_Learning-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCghSe-2vRGK4NOM7LLPyOAw)
-[![Location](https://img.shields.io/badge/Location-Douala_%2F_Yaoundé_%2F_Ngaoundéré,_Cameroon-0A7C32?style=for-the-badge&logo=google-maps&logoColor=white)]()
+[![Email](https://img.shields.io/badge/Email-magenel85%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:magenel85@gmail.com)
 
----
-
-```text
-« Unifier les infrastructures critiques (BTP BAEL 91, Sûreté OACI, Agro-climatologie au Sahel, Recherche Académique)
- avec l'IA Multimodale et l'ingénierie logicielle avancée (Google Antigravity, TabFM, Gemma 4 12B local, Neo4j GraphRAG)
- sous une gouvernance MLOps stricte : Zéro Hallucination, Souveraineté Totale, Traçabilité Mathématique. »
-```
+[![Dev.to](https://img.shields.io/badge/Dev.to-gervais__marie-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/gervais_marie)
+[![Devpost](https://img.shields.io/badge/Devpost-magenel85-003E54?style=flat-square&logo=devpost&logoColor=white)](https://devpost.com/magenel85)
+[![Google Developer](https://img.shields.io/badge/Google_Developer_Program-member-4285F4?style=flat-square&logo=google&logoColor=white)](https://me.developers.google.com/u/113140160674270711299)
+![Location](https://img.shields.io/badge/Douala_·_Ngaoundéré-Cameroon-0A7C32?style=flat-square&logo=googlemaps&logoColor=white)
 
 </div>
 
 ---
 
-## Doctrine d'Ingénierie & Architecture des Systèmes
+### 👋 About me
 
-Mon approche articule la rigueur mathématique du Génie Civil (ISTDI / IUC), la discipline opérationnelle et réglementaire de la sûreté aéronautique (CCAA / Annexe 17 OACI), et l'excellence académique du **Master professionnel en Intelligence Artificielle Appliquée** (Université de Ngaoundéré) :
-
-* **Edge AI & Souveraineté des Données :** Déploiement de modèles en local via LM Studio et Ollama (Google Gemma 4 12B QAT / Gemma 2B) garantissant une étanchéité mémoire absolue sans dépendance Cloud, pour la protection des données sensibles et des infrastructures critiques.
-* **Architectures Neuro-Symboliques (Zéro Hallucination) :** Découplage strict entre l'interprétation sémantique et le calcul physique. Le LLM orchestre les requêtes ; un moteur déterministe Python Sandbox (IfcOpenShell, BAEL 91, python-docx V4) exécute les calculs exacts en temps réel.
-* **GraphRAG vs VectorRAG :** Indexation ontologique sous Neo4j N10S et Cypher. Traversée de graphes de connaissances en triplets sémantiques, éliminant la dégradation par morcellement des vecteurs traditionnels.
-* **Observabilité & MLOps Actif :** Intégration continue de tests statistiques (Kolmogorov-Smirnov, Population Stability Index) dans des pipelines CI/CD sous MLflow, combinés à l'auditeur d'explicabilité SHAP Sentinel.
-* **Gouvernance & Conformité Réglementaire :** Traçabilité cryptographique SHA-256 et alignement avec les exigences de l'EU AI Act et des protocoles de certification scientifique (OKF v0.2 No-LLM).
+- 🎓 **Master's in Applied AI** at the University of Ngaoundéré (2025–2027, in progress), after a **BTS & Licence in Civil Engineering** (building).
+- 🤖 I build **document search (RAG, GraphRAG)**, **agent pipelines** and **data tooling**. My rule: show the source, or say "I don't know".
+- ✈️ **8 years in aviation security** (CCAA, shift lead): procedures, audits and incident reports. I bring the same discipline to software: tests, traceability, no silent guesses.
+- 🔭 **Now building:** [ArchiCam Studio](https://github.com/gervais-afk/plan-to-3d-house), which turns an architect's PDF plan into a 3D walkthrough, a cost estimate and client documents.
+- 💼 **Open to** AI / data engineering roles and freelance missions, remote or in Cameroon.
 
 ---
 
-## Écosystème des 6 Systèmes IA en Production
+### 🏗️ Flagship project: ArchiCam Studio, from 2D plan to 3D house
 
-| Système & Répertoire | Domaine & Cas d'Usage | Stack Technologique | Impact & Performance |
-| :--- | :--- | :--- | :--- |
-| **[Archi Cam AI](https://github.com/gervais-afk/archi-cam-ai)** | SaaS d'IA Agentique & Modélisation **5D BIM** pour estimation BTP et vérification structurelle. | Gemma 4 12B QAT local, Gemini 1.5/2.5 Pro, IfcOpenShell, Python Sandbox BAEL 91, Imagen 3 + ControlNet | **–99,2% de temps d'estimation** (<45s vs 7 jours) et zéro risque de surcoût ou d'erreur géométrique. |
-| **[K1-MATHINFO (v3.0.0)](https://github.com/gervais-afk/k1-mathinfo)** | Système Souverain d'IA Agentique Multi-Agents, GraphRAG & Certification Scientifique (DMI Univ. Ngaoundéré). | FastAPI 0.115, LangGraph 6 Agents, Neo4j 5.26 GraphRAG, Redis 7 Lua (<3ms), OKF v0.2 SHA-256 No-LLM | **0% citation fantôme**, valorisation de 28 ans de recherche (470 thèses, 1 366 nœuds), 77 tests validés (100%). |
-| **[Sovereign.BI Agentic](https://github.com/gervais-afk/sovereign-bi-agentic)** | Moteur décisionnel souverain d'interrogation de bases de données SQL/Graphes en langage naturel. | TypeScript Orchestrator, Neo4j GraphRAG, FastAPI, PostgreSQL (pgvector), Guardrails ABAC, SHAP Sentinel | Latence **<5 secondes** sur requêtes complexes avec explicabilité mathématique et traçabilité hors-ligne. |
-| **[Dataset Automator v4.0](https://github.com/gervais-afk/notebooks-factory)** *(Google Cloud Hackathon)* | Usine MLOps spatiale multi-agents, modèle fondation tabulaire & audit automatisé. | Google Antigravity SDK, Google TabFM, BigQuery Studio, Gemini, Gemma 2B, PAIR What-If Tool, Streamlit | Pipeline ML autonome en **<60s**, **125x réduction de coût de tokens**, conformité EU AI Act. |
-| **[VigieSahel](https://github.com/gervais-afk/VigieSahel)** | Système MLOps prédictif pour la résilience agro-climatique et l'anticipation épidémique au Sahel. | XGBoost & CatBoost (R² > 0.94), Supabase Realtime, Ingestion capteurs IoT poussière PM2.5 Harmattan | **–35% d'échecs de semis** et anticipation des flambées épidémiques **14 jours en amont**. |
-| **[ASU-Audit-Ready](https://github.com/gervais-afk/ASU-Audit-Ready)** | Plateforme décisionnelle pour la CCAA : conformité réglementaire de sûreté aéroportuaire (OACI). | Python, Streamlit, moteur documentaire python-docx V4, Simulateur d'inspection 100 points | **Économie de 40h/mois/aéroport** (génération de rapports mensuels normés en <2 secondes). |
+<table>
+<tr>
+<td width="40%" valign="middle"><img src="assets/archicam-plan.jpg" alt="2D floor plan generated by ArchiCam Studio" width="100%"></td>
+<td width="60%" valign="middle"><img src="assets/archicam-3d.gif" alt="The plan rises into a 3D structure, then a photorealistic render" width="100%"></td>
+</tr>
+</table>
 
----
+**[plan-to-3d-house](https://github.com/gervais-afk/plan-to-3d-house)**: a web platform for architects in Cameroon.
 
-## Arsenal Technologique & MLOps
+- **Reads real CAD PDFs**: walls from the cut pen, doors from swing arcs, windows from glazing lines, and the scale **measured from the written dimensions** (it caught a title block saying 1/50 on a plan drawn at 1/80).
+- **3D in the browser** (Three.js): the house rises as you scroll, with a guided tour, a free walk with stairs, and several floors, each with its own ceiling height.
+- **Deliverables for the client**: cost estimate in FCFA, preliminary design file (APS), plan book, PDF exports, and AI photorealistic renders.
+- **Never invents silently**: anything uncertain goes to a "to check" list, and the human validations stay human.
+- **Engineering**: ~107 JS modules (~57k lines), **750+ automated tests** (`node:test`), no build step, no runtime framework.
 
-### Modèles d'IA & Orchestration Agentique
-![Google Gemini 3.5](https://img.shields.io/badge/Google_Gemini_3.5_Flash_%26_Pro-8E75B2?style=flat-square&logo=google&logoColor=white)
-![Google TabFM](https://img.shields.io/badge/Google_TabFM_Foundation_Model-4285F4?style=flat-square&logo=google&logoColor=white)
-![Google Gemma 4](https://img.shields.io/badge/Google_Gemma_4_12B_QAT_%2F_Gemma_2B-34A853?style=flat-square&logo=google&logoColor=white)
-![Google Antigravity SDK](https://img.shields.io/badge/Google_Antigravity_Agentic_SDK-00F2FE?style=flat-square&logo=google&logoColor=black)
-![Firebase Genkit](https://img.shields.io/badge/Firebase_Genkit-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![CrewAI & LangGraph](https://img.shields.io/badge/CrewAI_%26_LangGraph-000000?style=flat-square&logo=python&logoColor=00F2FE)
-![Ollama / LM Studio](https://img.shields.io/badge/Local_Edge_Ollama_%2F_LM_Studio-34D399?style=flat-square&logo=linux&logoColor=white)
-
-### Bases de Données, Graphes & Observabilité
-![Google BigQuery Studio](https://img.shields.io/badge/Google_BigQuery_Studio_48ms-669DF6?style=flat-square&logo=googlecloud&logoColor=white)
-![Neo4j GraphRAG](https://img.shields.io/badge/Neo4j_5.26_GraphRAG_%26_Cypher-008CC1?style=flat-square&logo=neo4j&logoColor=white)
-![PostgreSQL pgvector](https://img.shields.io/badge/PostgreSQL_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis 7 Lua](https://img.shields.io/badge/Redis_7_Lua_Cache_%3C3ms-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Supabase Realtime](https://img.shields.io/badge/Supabase_Realtime_%26_Auth-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow_Lifecycle_Tracking-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![SHAP Sentinel](https://img.shields.io/badge/SHAP_Sentinel_Explainable_AI-FF6B6B?style=flat-square&logo=plotly&logoColor=white)
-![EU AI Act Seal](https://img.shields.io/badge/EU_AI_Act_RSASSA--PSS_Seal-003399?style=flat-square&logo=shield&logoColor=white)
-
-### Ingénierie Métier, Sécurité & Calcul Structurel
-![IfcOpenShell](https://img.shields.io/badge/IfcOpenShell_5D_BIM-E65100?style=flat-square&logo=python&logoColor=white)
-![Norme BAEL 91](https://img.shields.io/badge/Calcul_Structurel_BAEL_91-757575?style=flat-square&logo=blueprint&logoColor=white)
-![Python Docx V4](https://img.shields.io/badge/Report_Engine_Python_docx_V4-3776AB?style=flat-square&logo=python&logoColor=white)
-![OACI Compliance](https://img.shields.io/badge/AVSEC_OACI_Annex_17-003366?style=flat-square&logo=airbus&logoColor=white)
-![Pydantic V2](https://img.shields.io/badge/Pydantic_V2_Data_Validation-E92063?style=flat-square&logo=python&logoColor=white)
-
-### CI/CD, DevOps & Déploiement
-![Google Cloud Run](https://img.shields.io/badge/Google_Cloud_Run_Serverless-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker_Isolation-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_KS--Test_Drift-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit_UI_Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![FastAPI & Next.js](https://img.shields.io/badge/FastAPI_0.115_%2F_Next.js_14-009688?style=flat-square&logo=fastapi&logoColor=white)
+`JavaScript` `Three.js` `Node.js` `pdf.js` `Gemini API` `Remotion`
 
 ---
 
-## Activité & Métriques GitHub
+### 🧠 Other projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/k1-mathinfo.jpg" alt="K1-MathInfo assistant" width="100%">
+
+**K1-MathInfo**: academic research assistant (GraphRAG)<br>
+Master's project for the Math & CS department, University of Ngaoundéré (team of two).
+
+- 525 works (2010–2026) searchable with **hybrid search, references and abstention**
+- Explainable recommendations (weighted Jaccard)
+- Six-dimension **star-schema warehouse** for OLAP
+
+`FastAPI` `Neo4j` `Redis` `LangGraph` `OLAP`<br>
+🔗 [Live demo](https://k1.archicam-ai.com) · 📝 [Article](https://dev.to/gervais_marie/building-a-zero-hallucination-academic-graphrag-1379-nodes-multi-agent-orchestration-local-4mfo) · 🔒 code private (university)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/dataset-automator.jpg" alt="Dataset Automator" width="100%">
+
+**Dataset Automator**: MLOps notebook factory<br>
+Solo prototype for the **Google Cloud #AllThingsAgentic Hackathon**.
+
+- Profiles and cleans CSV files, then compares tabular models in a reproducible flow
+- Applies business rules and tracks experiments
+- Generates **documented, ready-to-run Jupyter notebooks**
+
+`Python` `Gemini` `Genkit` `scikit-learn` `Streamlit`<br>
+💻 [Code](https://github.com/gervais-afk/notebooks-factory) · 🏆 [Devpost](https://devpost.com/magenel85) · 📝 [Article](https://dev.to/gervais_marie/how-i-built-a-multi-agent-mlops-control-center-with-google-tabfm-gemma-2b-eu-ai-act-38c7)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/vigiesahel.jpg" alt="VigieSahel dashboard" width="100%">
+
+**VigieSahel**: climate, health and farming risk in the Sahel<br>
+Predictive dashboard: crop yields, air quality (PM2.5) and epidemic alerts by region.
+
+- Gradient boosting models (XGBoost, CatBoost) with tracked experiments
+- Data-drift monitoring
+- Real-time database (Supabase) behind the dashboard
+
+`Python` `XGBoost` `CatBoost` `Supabase` `MLflow` `Streamlit`<br>
+💻 [Code](https://github.com/gervais-afk/VigieSahel)
+
+</td>
+<td width="50%" valign="top">
+
+**🎬 Remotion Studio**: videos generated from code<br>
+Product videos built straight from the 3D model (React + Three.js), with AI voices, subtitles and automatic loudness control (−14 LUFS). Delivered in horizontal and TikTok vertical formats.
+
+`TypeScript` `React` `Remotion` `Three.js` `FFmpeg`<br>
+💻 [Code](https://github.com/gervais-afk/remotion-studio)
+
+---
+
+**🔒 Private repositories** (demo on request)
+
+- **Archi Cam AI**: BIM / IFC analysis and quantity takeoff for construction
+- **ASU Audit-Ready**: compliance dashboard for airport security audits
+- **Sovereign BI**: questions in plain language over SQL and graph data, with guardrails
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,threejs,nodejs,fastapi&perline=7" alt="Languages and frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,mongodb,pytorch,sklearn,docker&perline=7" alt="Data and ML"><br>
+  <img src="https://skillicons.dev/icons?i=gcp,firebase,supabase,vercel,githubactions,git&perline=6" alt="Cloud and tooling">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Neo4j_%2F_Cypher-008CC1?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j">
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" alt="CrewAI">
+  <img src="https://img.shields.io/badge/Genkit-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Genkit">
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white" alt="MCP">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
+  <img src="https://img.shields.io/badge/Optuna-2E5C8A?style=flat-square" alt="Optuna">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Remotion-0B84F3?style=flat-square" alt="Remotion">
+</p>
+
+---
+
+### ✍️ Writing & talks
+
+- 📝 [Building a zero-hallucination academic GraphRAG](https://dev.to/gervais_marie/building-a-zero-hallucination-academic-graphrag-1379-nodes-multi-agent-orchestration-local-4mfo) (Dev.to)
+- 📝 [How I built a multi-agent MLOps control center](https://dev.to/gervais_marie/how-i-built-a-multi-agent-mlops-control-center-with-google-tabfm-gemma-2b-eu-ai-act-38c7) (Dev.to)
+- 🎥 [Le Lab du Machine Learning](https://www.youtube.com/channel/UCghSe-2vRGK4NOM7LLPyOAw): ML tutorials in French (YouTube)
+- 🏅 Certificate of Excellence & Integrity, CCAA (2023)
+
+---
+
+<details>
+<summary><b>🇫🇷 Version française</b></summary>
+
+<br>
+
+**Ingénieur IA & Architecte Data.** Je conçois de la recherche documentaire (RAG, GraphRAG), des chaînes d'agents et des outils de données qu'un expert métier peut vérifier.
+
+- 🎓 Master professionnel en IA appliquée, Université de Ngaoundéré (2025–2027, en cours) ; BTS et Licence en génie civil (bâtiment).
+- ✈️ 8 ans en sûreté aéroportuaire (CCAA, chef de groupe) : procédures, audits, rapports d'incidents.
+- 🏗️ Projet phare : **ArchiCam Studio**. Il lit un plan PDF d'architecte et en tire une visite 3D, une estimation en FCFA et les documents du client. Plus de 750 tests automatiques.
+- 💼 Ouvert aux postes en IA et data, et aux missions en freelance (à distance ou au Cameroun).
+
+📄 [CV en français (PDF)](https://portfolio-gervais.vercel.app/KOA_MARIE_GERVAIS_NELLY_CV_FR.pdf) · 🌐 [Portfolio](https://portfolio-gervais.vercel.app/)
+
+</details>
 
 <div align="center">
 
-<a href="https://github.com/gervais-afk">
-  <img src="https://github-readme-stats.vercel.app/api?username=gervais-afk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=00F2FE&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" width="49%" />
-</a>
-<a href="https://github.com/gervais-afk">
-  <img src="https://streak-stats.demolab.com/?user=gervais-afk&theme=tokyonight&hide_border=true&background=090D16&ring=00F2FE&fire=38BDF8&currStreakLabel=00F2FE" alt="GitHub Streak" width="49%" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/gervais-afk">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gervais-afk&layout=compact&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=00F2FE&text_color=94A3B8" alt="Top Languages" width="55%" />
-</a>
+**Let's talk:** [magenel85@gmail.com](mailto:magenel85@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marie-gervais-koa) · [Portfolio](https://portfolio-gervais.vercel.app/?lang=en)
 
 </div>
-
----
-
-### 📚 Publications, Démos & Ressources Techniques
-
-* **Publication GraphRAG & IA Souveraine (Dev.to) :** [« Building a Zero-Hallucination Academic GraphRAG: 1,379 Nodes, Multi-Agent Orchestration & Local SLMs »](https://dev.to/gervais_marie/building-a-zero-hallucination-academic-graphrag-1379-nodes-multi-agent-orchestration-local-4mfo)
-* **Publication MLOps (Dev.to) :** [« How I Built a Multi-Agent MLOps Control Center with Google TabFM, Gemma 2B & EU AI Act Attestations »](https://dev.to/gervais_marie/how-i-built-a-multi-agent-mlops-control-center-with-google-tabfm-gemma-2b-eu-ai-act-38c7)
-* **Hackathon Mondial Google Cloud (#AllThingsAgentic) :** [Vidéo Démo YouTube (1080p)](https://www.youtube.com/channel/UCghSe-2vRGK4NOM7LLPyOAw) · [Soumission Devpost](https://devpost.com/magenel85)
-* **Livre Blanc 2026 :** « Architectures Neuro-Symboliques & IA Souveraine Edge en Afrique » — [Disponible sur le Portfolio](https://portfolio-gervais.vercel.app/)
-* **Podcast IA Deep-Dive (NotebookLM) :** Analyses audio disponibles sur le [Lecteur Audio du Portfolio](https://portfolio-gervais.vercel.app/#projects)
-* **Chaîne YouTube :** Tutoriels et analyses d'ingénierie sur [Le Lab du Machine Learning](https://www.youtube.com/channel/UCghSe-2vRGK4NOM7LLPyOAw)
-* **Contact Professionnel :** Ouvert aux collaborations techniques et missions d'ingénierie en IA souveraine et Data Architecture. Email : [magenel85@gmail.com](mailto:magenel85@gmail.com)
-
----
-
-
-
-## Profil & Propriété Intellectuelle
-
-* **Lead AI Engineer & Data Architect** : **KOA MARIE GERVAIS NELLY (Gervais Marie)** ([@gervais-afk](https://github.com/gervais-afk) / [Devpost: magenel85](https://devpost.com/magenel85))
-* **Affiliation Google** : **Google Developer Program Member** ([Google Developers Profile](https://me.developers.google.com/u/113140160674270711299))
-* **Formation Académique** : Master en Intelligence Artificielle Appliquée & Data Science (*Université de Ngaoundéré*) & Licence / BTS Génie Civil (*IUC Douala*)
-* **Distinction Institutionnelle** : **Certificat d'Excellence pour la Performance & l'Intégrité (CCAA, Avril 2023)** décerné par le Directeur Général
-* **Profils Professionnels** : [LinkedIn](https://www.linkedin.com/in/marie-gervais-koa) · [GitHub](https://github.com/gervais-afk) · [Devpost](https://devpost.com/magenel85) · [Portfolio Web Officiel](https://portfolio-gervais.vercel.app/)
-
-### Mentions Légales
-> **Copyright (c) 2026 KOA MARIE GERVAIS NELLY (@gervais-afk). All Rights Reserved.**  
-> Les architectures multi-agents, moteurs déterministes et interfaces logicielles présentés dans ces répertoires constituent la propriété intellectuelle exclusive de l'auteur.
