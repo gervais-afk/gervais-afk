@@ -67,7 +67,7 @@ Master's project for the Math & CS department, University of Ngaoundéré (team 
 - Six-dimension **star-schema warehouse** for OLAP
 
 `FastAPI` `Neo4j` `Redis` `LangGraph` `OLAP`<br>
-🔗 [Live demo](https://k1.archicam-ai.com) · 📝 [Article](https://dev.to/gervais_marie/building-a-zero-hallucination-academic-graphrag-1379-nodes-multi-agent-orchestration-local-4mfo) · 🔒 code private (university)
+🔗 [Live demo](https://k1.archicam-ai.com) · 📝 [Article](https://dev.to/gervais_marie/building-a-zero-hallucination-academic-graphrag-1379-nodes-multi-agent-orchestration-local-4mfo) · 🖼️ [Showcase](https://github.com/gervais-afk/k1-mathinfo-showcase) (code private, university)
 
 </td>
 <td width="50%" valign="top">
@@ -112,11 +112,11 @@ Product videos built straight from the 3D model (React + Three.js), with AI voic
 
 ---
 
-**🔒 Private repositories** (demo on request)
+**🔒 Private code, public showcases** (demo on request)
 
-- **Archi Cam AI**: BIM / IFC analysis and quantity takeoff for construction
-- **ASU Audit-Ready**: compliance dashboard for airport security audits
-- **Sovereign BI**: questions in plain language over SQL and graph data, with guardrails
+- **[Archi Cam AI](https://github.com/gervais-afk/archi-cam-ai-showcase)**: BIM / IFC analysis and quantity takeoff for construction
+- **[ASU Audit-Ready](https://github.com/gervais-afk/asu-audit-ready-showcase)**: compliance dashboard for airport security audits
+- **[Sovereign BI](https://github.com/gervais-afk/sovereign-bi-showcase)**: questions in plain language over SQL and graph data, with guardrails
 
 </td>
 </tr>
